@@ -72,7 +72,7 @@ I'm currently reading/listening to the following:
 - [Get a $100 when you open a new Ally bank account](https://ally.com/referral?code=5J3Q5X4J5X)
 - [Get $5 to use toward any audiobook on Audible when you sign up](https://www.audible.com/ep/invited?source_code=AUDOR1510205264236&referralCode=2BSKL44DARKZ)
 - [Become an Awesome Podcast Guest](https://podcastify.me/awesome?ref=76)
-- [Get a Chase Sapphire card, get bonus points](https://www.referyourchasecard.com/19o/WOO1KGXH23)
+- [Get a Chase Sapphire card, get bonus points](https://www.referyourchasecard.com/19y/2UPVJJ1AZ5)
 - [Boost your career with edX](https://edx.sjv.io/c/1325234/1876740/17728)
 - [Save money when you shop with Ibotta](https://ibotta.onelink.me/iUfE/8cc13c64?friend_code=ohtjona)
 - [Take control of your data with Optery](https://get.optery.com/3nmb72ni2fsl)
